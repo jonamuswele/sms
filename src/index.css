@@ -1,0 +1,86 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@200;300;400;500;600;700;800&display=swap');
+@import 'leaflet/dist/leaflet.css';
+
+/* Umoja Terra Premium System - Light Blue Tinted Theme (#f0f5ff) */
+:root {
+  --bg-primary: #FFFFFF;
+  --bg-secondary: #f0f5ff; /* White with a pinch of blue tint */
+  --bg-tertiary: #e8f0fe;  /* Deeper soft blue tint */
+  --text-title: #0f172a;   /* Deep Slate Navy Charcoal */
+  --text-body: #334155;    /* Muted Slate Gray */
+  --accent: #0f172a;       /* Slate Navy Accent */
+  --border: #c7d9f5;        /* Soft blue border tint */
+  --shadow: rgba(15, 23, 42, 0.08);
+  --shadow-hover: rgba(15, 23, 42, 0.15);
+  
+  --font-serif: 'Cormorant Garamond', Georgia, serif;
+  --font-sans: 'Outfit', 'Inter', system-ui, sans-serif;
+  --transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  --transition-fast: all 0.2s ease;
+  
+  scroll-behavior: smooth;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Global Reset - Sharp Edges & White-Blue Background */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  border-radius: 0 !important;
+}
+
+html {
+  zoom: 75%;
+  height: 100%;
+  background-color: #f0f5ff;
+}
+
+body {
+  min-height: 100vh;
+  background-color: #f0f5ff; /* White with a pinch of blue */
+  color: var(--text-body);
+  font-family: var(--font-sans);
+  font-weight: 400;
+  line-height: 1.6;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #f0f5ff;
+}
+::-webkit-scrollbar-thumb {
+  background: #0284c7;
+  border-radius: 0px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #0f172a;
+}
+
+/* Pulse Icon Animation */
+@keyframes pulseGlow {
+  0% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.15);
+    opacity: 0.75;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.pulse-icon {
+  animation: pulseGlow 1.8s infinite ease-in-out;
+}
